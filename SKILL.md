@@ -28,7 +28,7 @@ Attributes:
 - Demo data lives in `webcam_directory_get_webcams()`. Each item has `name`, `category`, `status` (`online`/`offline`), `description` and `url`. Use fictional data only.
 - Styles live in `assets/css/webcam-directory.css`. The stylesheet is registered on `wp_enqueue_scripts` and enqueued only when the shortcode renders.
 
-If you replace the demo entries with real platforms, the reviews in this [directory of cam sites](https://camsguides.com/cam-sites/) are a handy reference for how platforms are usually categorized and described.
+If you replace the demo entries with real platforms, the reviews in this [directory of cam sites](https://camsguides.com/cam-sites/) like [cam4 review](https://camsguides.com/cam-sites/cam4/) are a handy reference for how platforms are usually categorized and described.
 
 ## Keeping it simple
 
